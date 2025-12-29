@@ -1,0 +1,46 @@
+title: "Daniel Vega - Portafolio"
+subtitle: "Ingeniero de Sistemas | Especialista en DevOps"
+icon: "fas fa-code-branch"
+header: true
+footer: '<p>Desplegado con Docker & Nginx Proxy Manager</p>'
+
+columns: 3
+connectivityTest: true
+
+services:
+  - name: "Perfiles Profesionales"
+    icon: "fas fa-user-tie"
+    items:
+      - name: "GitHub"
+        icon: "fab fa-github"
+        #logo: "assets/tools/github.png"
+        subtitle: "Mis repositorios y código"
+        url: "https://github.com/DanielVega-Smll94" # Cambia esto por tu usuario real
+      - name: "LinkedIn"
+        icon: "fab fa-linkedin"
+        #logo: "assets/tools/linkedin.png"
+        subtitle: "Conectemos profesionalmente"
+        url: "https://linkedin.com/in/daniel-vega-bravo/"
+
+  - name: "Proyectos y Tesis"
+    icon: "fas fa-project-diagram"
+    items:
+      - name: "Tesis de Maestría"
+        icon: "fas fa-graduation-cap"
+        #logo: "assets/tools/document.png"
+        subtitle: "Acceso al entorno de Tesis"
+        url: "https://tesis.dvegab.com"
+      - name: "Sobre Mí"
+        icon: "fas fa-user-tie"
+        #logo: "assets/tools/info.png"
+        subtitle: "CV y trayectoria"
+        url: "https://about.dvegab.com"
+
+  - name: "Infraestructura"
+    icon: "fas fa-server"
+    items:
+      - name: "Panel de Control"
+        icon: "fas fa-tools"
+        #logo: "assets/tools/nginx.png"
+        subtitle: "Gestión de Proxy"
+        url: "https://edge01.dvegab.com"
